@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## 1. What is this tool?
 OpenSearch is an open-search search and analytics engine used to store, search and analyze large amounts of unstructured data. It is commonly used for applications such as log analysis, full-text search, and monitoring systems.
 
@@ -57,3 +58,6 @@ In-stock products under 300:
 "name":"Skateboard"
 ```
 
+=======
+# OpenSearch
+>>>>>>> 445d495c6e680ea9fe2e42b72b624d603f583a76
