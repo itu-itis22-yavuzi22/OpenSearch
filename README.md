@@ -13,11 +13,14 @@ OpenSearch is an open-search search and analytics engine used to store, search a
 
 ## 3. Installation
 
-```docker pull opensearchproject/opensearch:latest```
+```
+git clone https://github.com/itu-itis22-yavuzi22/OpenSearch
+docker pull opensearchproject/opensearch:latest
+```
 
 ## 4. Running the example
 
-```git clone https://github.com/itu-itis22-yavuzi22/OpenSearch
+```
 cd OpenSearch
 chmod +x script.sh
 ./script.sh 
@@ -56,4 +59,7 @@ In-stock products under 300:
 "price":80
 "name":"Skateboard"
 ```
+
+## 6. AI Usage Disclosure
+I used ChatGPT to help me write the Bash script and also to generate an initial image for the slides which I later edited and refined. 
 
